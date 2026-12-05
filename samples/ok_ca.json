@@ -1,0 +1,26 @@
+{
+  "state": "CA",
+  "kind": "homestead",
+  "ca": {
+    "base_year": 2020,
+    "base_year_value": "500000"
+  },
+  "years": [
+    {
+      "tax_year": 2021,
+      "market_value": "600000",
+      "stated_value": "505180",
+      "stated_factor": "1.01036"
+    },
+    {
+      "tax_year": 2022,
+      "market_value": "480000",
+      "stated_value": "480000"
+    },
+    {
+      "tax_year": 2023,
+      "market_value": "620000",
+      "stated_value": "525589.27"
+    }
+  ]
+}
