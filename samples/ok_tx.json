@@ -1,0 +1,23 @@
+{
+  "state": "TX",
+  "kind": "homestead",
+  "years": [
+    {
+      "tax_year": 2024,
+      "market_value": "300000",
+      "homestead_since": "2023-03-01",
+      "stated_value": "300000"
+    },
+    {
+      "tax_year": 2025,
+      "market_value": "360000",
+      "new_improvements": 20000,
+      "stated_value": "350000"
+    },
+    {
+      "tax_year": 2026,
+      "market_value": "400000",
+      "stated_value": "385000"
+    }
+  ]
+}
