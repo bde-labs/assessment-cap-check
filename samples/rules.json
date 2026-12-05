@@ -1,0 +1,52 @@
+{
+  "tx": {
+    "source": "Tex. Tax Code 23.23 and 23.231 (23.231(k): expires 2026-12-31); synthetic copy of public figures",
+    "homestead_cap_pct": 10,
+    "circuit_breaker": {
+      "cap_pct": 20,
+      "thresholds": {
+        "2024": 5000000,
+        "2025": 5160000,
+        "2026": 5320000
+      },
+      "valid_from": "2024-01-01",
+      "valid_to": "2026-12-31",
+      "pre_2023_owners_count_from": "2023-01-01",
+      "source": "Tex. Tax Code 23.231; Texas Comptroller thresholds"
+    }
+  },
+  "ca": {
+    "source": "Cal. Rev. & Tax. Code 51; BOE letter to assessors 2026/002; synthetic copy of public figures",
+    "factors": {
+      "2010-11": "0.99763",
+      "2021-22": "1.01036",
+      "2022-23": "1.02",
+      "2023-24": "1.02",
+      "2024-25": "1.02",
+      "2025-26": "1.02",
+      "2026-27": "1.02"
+    }
+  },
+  "fl": {
+    "source": "Fla. Stat. 193.155; Fla. DOR bulletins PTO 26-07 and 26-21; synthetic copy of public figures",
+    "soh_cap_pct": {
+      "2022": "3.0",
+      "2023": "3.0",
+      "2024": "3.0",
+      "2025": "2.9",
+      "2026": "2.7"
+    },
+    "portability_limit": 500000,
+    "immediate_prior_required_before_roll": 2027,
+    "nonhomestead_nonschool_cap_pct": [
+      {
+        "valid_to": "2026-12-31",
+        "pct": 10
+      },
+      {
+        "valid_from": "2027-01-01",
+        "pct": 5
+      }
+    ]
+  }
+}
