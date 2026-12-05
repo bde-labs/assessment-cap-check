@@ -1,0 +1,34 @@
+{
+  "state": "FL",
+  "kind": "homestead",
+  "years": [
+    {
+      "tax_year": 2025,
+      "market_value": "250000",
+      "homestead_since": "2020-06-01",
+      "stated_value": "200000"
+    },
+    {
+      "tax_year": 2026,
+      "market_value": "250000",
+      "stated_value": "205400"
+    },
+    {
+      "tax_year": 2027,
+      "market_value": "260000",
+      "change_of_ownership": true,
+      "stated_value": "260000"
+    }
+  ],
+  "fl_port": {
+    "prior_just": "400000",
+    "prior_assessed": "250000",
+    "prior_homestead_jan1_years": [
+      2026
+    ],
+    "immediate": true,
+    "new_just": "500000",
+    "roll_year": 2027,
+    "stated_assessed": "350000"
+  }
+}
